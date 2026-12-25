@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How SelvageSet handles local work orders, device backups, user-initiated sharing, and support requests.">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy · SelvageSet</title>
+  <style>
+    :root { color-scheme:light dark; --paper:#faf6ec; --card:#fffdf7; --ink:#302b2c; --muted:#655c5c; --berry:#971e44; --line:#d8c9bb; --wash:#f0e4df; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--berry); text-underline-offset:.2em; }
+    a:focus-visible { outline:3px solid var(--berry); outline-offset:5px; border-radius:2px; }
+    .skip { position:absolute; left:1rem; top:-5rem; padding:.6rem; background:var(--card); }
+    .skip:focus { top:1rem; }
+    .wrap { width:min(100% - 2.5rem,980px); margin:auto; }
+    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding:1.5rem 0; border-bottom:1px dashed var(--line); }
+    .brand { font-weight:750; letter-spacing:-.04em; font-size:1.5rem; text-decoration:none; }
+    nav { display:flex; gap:1.5rem; font-size:.95rem; }
+    main { max-width:760px; padding:3.5rem 0; }
+    .eyebrow { color:var(--berry); font-size:.8rem; letter-spacing:.13em; text-transform:uppercase; font-weight:750; }
+    h1 { font:600 clamp(2.6rem,7vw,4.5rem)/1.08 Georgia,serif; letter-spacing:-.045em; margin:.7rem 0 1.25rem; }
+    h2 { font:600 1.6rem/1.25 Georgia,serif; margin:0 0 .8rem; }
+    p { margin:.6rem 0 1rem; }
+    .intro { font-size:1.15rem; color:var(--muted); }
+    .summary { border-left:4px solid var(--berry); border-radius:.2rem; padding:1rem 1.3rem; background:var(--wash); margin:2rem 0; }
+    .summary p { margin:0; }
+    section { padding:1.7rem 0 .7rem; border-top:1px solid var(--line); }
+    li + li { margin-top:.5rem; }
+    ul { padding-left:1.3rem; }
+    footer { border-top:1px dashed var(--line); padding:1.5rem 0 2.5rem; color:var(--muted); font-size:.9rem; }
+    @media (max-width:680px) { main { padding-top:2.5rem; } }
+    @media (prefers-color-scheme:dark) { :root { --paper:#201c1d; --card:#292425; --ink:#f4e9df; --muted:#cabeb9; --berry:#ffa2bd; --line:#5d4b50; --wash:#35272d; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="support.html">SelvageSet</a>
+      <nav aria-label="Main navigation"><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+    </header>
+    <main id="main">
+      <div class="eyebrow">SelvageSet: Fabric Cut Planner</div>
+      <h1>Your work stays with you.</h1>
+      <p class="intro">Privacy policy · Updated December 25, 2026</p>
+      <div class="summary"><p>SelvageSet plans fabric cuts on your device. The app has no account, advertising, analytics SDK, tracking, or automatic upload to the developer. We do not collect data through the app.</p></div>
+      <section aria-labelledby="local">
+        <h2 id="local">The information you enter</h2>
+        <p>The app stores your work orders locally, including order and component names, fabric dimensions, quantities, rotation choices, and cutting progress. It also saves which order is currently selected. Layouts are calculated on the device.</p>
+        <p>Saved orders use a file in the app’s private Application Support directory, with iOS file protection. This file is not sent to a developer server. The app does not request access to your contacts, photos, microphone, camera, or location.</p>
+      </section>
+      <section aria-labelledby="backups">
+        <h2 id="backups">Device backups and deletion</h2>
+        <p>Your device’s system backup may include the app’s saved orders, depending on the backup services and settings you use. Apple or your chosen backup provider handles those copies under its own terms. SelvageSet does not operate a cloud sync or backup service, and the developer cannot access or restore your local orders.</p>
+        <p>You can remove an order from the Orders menu. Deleting the app removes its local app data; offloading an app can retain its documents and data. Manage device backups separately through your system or backup provider. Deleting an order does not remove copies you have already shared or copies retained in an existing backup.</p>
+      </section>
+      <section aria-labelledby="sharing">
+        <h2 id="sharing">Sharing is your choice</h2>
+        <p>Share cutting list opens the iOS share sheet with a text copy of the order’s cutting report. The report can include the order title, component names, dimensions, quantities, set numbers, placements, rotation, and cut instructions.</p>
+        <p>A copy goes to the app, service, or person you select. That destination controls its handling of the copy. Check the report before sharing, especially if you have used identifying information in an order name. Sharing does not upload a copy to the developer automatically.</p>
+      </section>
+      <section aria-labelledby="purchase">
+        <h2 id="purchase">Purchases and system services</h2>
+        <p>SelvageSet is a one-time paid download with no subscriptions or in-app purchases. Apple processes the App Store purchase. The developer does not receive your payment card details through the app.</p>
+        <p>Apple may separately process App Store, device backup, or diagnostic information under your Apple settings and Apple’s policies. This app does not include a developer-run analytics or crash-reporting service.</p>
+      </section>
+      <section aria-labelledby="support">
+        <h2 id="support">This website and support</h2>
+        <p>These support and privacy pages contain no analytics scripts, embedded third-party resources, forms, or advertising, and set no cookies of their own. The pages are hosted by GitHub Pages. GitHub may process technical request information, such as an IP address, to operate its hosting service under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+        <p>If you choose to <a href="https://github.com/itzhaolei/itzhaolei.github.io/issues/new?title=SelvageSet%20support">contact support through GitHub</a>, your GitHub identity and the content you submit are visible in a public issue. We use the information you choose to provide to understand and respond to your request. Do not post customer details, private work orders, payment details, or other sensitive information. Review any screenshots before attaching them.</p>
+        <p>GitHub controls its own accounts, platform records, and retention. A public issue may be copied by others. You can edit your own issue content using GitHub’s controls; for questions about information you sent to support, use the same support link without repeating sensitive details.</p>
+      </section>
+      <section aria-labelledby="changes">
+        <h2 id="changes">Questions and policy changes</h2>
+        <p>For questions about this policy, <a href="https://github.com/itzhaolei/itzhaolei.github.io/issues/new?title=SelvageSet%20support">open a SelvageSet support issue</a>. Changes to the app’s data practices will be reflected here with an updated date.</p>
+      </section>
+    </main>
+    <footer>SelvageSet: Fabric Cut Planner · <a href="support.html">Support</a></footer>
+  </div>
+</body>
+</html>

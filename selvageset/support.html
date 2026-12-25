@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Help with SelvageSet: Fabric Cut Planner, an offline iPhone planner for rectangular fabric pieces and complete sets.">
+  <meta name="color-scheme" content="light dark">
+  <title>Support · SelvageSet</title>
+  <style>
+    :root { color-scheme: light dark; --paper:#faf6ec; --card:#fffdf7; --ink:#302b2c; --muted:#655c5c; --berry:#971e44; --line:#d8c9bb; --wash:#f0e4df; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--berry); text-underline-offset:.2em; }
+    a:focus-visible { outline:3px solid var(--berry); outline-offset:5px; border-radius:2px; }
+    .skip { position:absolute; left:1rem; top:-5rem; padding:.6rem; background:var(--card); }
+    .skip:focus { top:1rem; }
+    .wrap { width:min(100% - 2.5rem,980px); margin:auto; }
+    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding:1.5rem 0; border-bottom:1px dashed var(--line); }
+    .brand { font-weight:750; letter-spacing:-.04em; font-size:1.5rem; text-decoration:none; }
+    nav { display:flex; gap:1.5rem; font-size:.95rem; }
+    main { padding:3.5rem 0; }
+    .eyebrow { color:var(--berry); font-size:.8rem; letter-spacing:.13em; text-transform:uppercase; font-weight:750; }
+    h1,h2,h3 { line-height:1.15; }
+    h1 { font:600 clamp(2.6rem,7vw,4.5rem)/1.08 Georgia,serif; letter-spacing:-.045em; margin:.7rem 0 1.25rem; max-width:780px; }
+    h2 { font:600 1.8rem/1.2 Georgia,serif; margin:0 0 1.2rem; }
+    h3 { font-size:1.05rem; margin:1.6rem 0 .5rem; }
+    p { margin:.6rem 0 1rem; }
+    .intro { font-size:1.15rem; max-width:690px; color:var(--muted); }
+    .contact { background:var(--berry); color:var(--paper); display:inline-block; font-weight:650; padding:.75rem 1.1rem; border-radius:.35rem; text-decoration:none; margin:.5rem 0; }
+    .contact:focus-visible { outline-offset:4px; }
+    .small { font-size:.9rem; color:var(--muted); max-width:680px; }
+    .grid { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:1.4rem; margin:3rem 0 1.4rem; align-items:start; }
+    section { border:1px solid var(--line); background:var(--card); padding:1.8rem; border-radius:.55rem; }
+    .note { background:var(--wash); }
+    ol,ul { padding-left:1.3rem; }
+    li + li { margin-top:.7rem; }
+    dl { margin:0; }
+    dt { font-weight:700; margin-top:1rem; }
+    dd { margin:.2rem 0 0; color:var(--muted); }
+    footer { border-top:1px dashed var(--line); padding:1.5rem 0 2.5rem; color:var(--muted); font-size:.9rem; }
+    @media (max-width:680px) { main { padding-top:2.5rem; } .grid { grid-template-columns:1fr; margin-top:2rem; } section { padding:1.3rem; } }
+    @media (prefers-color-scheme:dark) { :root { --paper:#201c1d; --card:#292425; --ink:#f4e9df; --muted:#cabeb9; --berry:#ffa2bd; --line:#5d4b50; --wash:#35272d; } .contact { color:#251a20; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="support.html">SelvageSet</a>
+      <nav aria-label="Main navigation"><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+    </header>
+    <main id="main">
+      <div class="eyebrow">Fabric cut planner · iPhone</div>
+      <h1>A little clarity before the first cut.</h1>
+      <p class="intro">Plan rectangular fabric pieces, see how many complete sets your offcuts can cover, and follow a numbered cutting sequence. Here is how to get started with SelvageSet.</p>
+      <a class="contact" href="https://github.com/itzhaolei/itzhaolei.github.io/issues/new?title=SelvageSet%20support">Contact support on GitHub</a>
+      <p class="small">GitHub sign-in is required to submit an issue. Issues and attachments are public. Use a made-up order name and sample measurements; do not include customer details, payment information, or other private material.</p>
+      <div class="grid">
+        <section aria-labelledby="start">
+          <h2 id="start">From offcuts to a work order</h2>
+          <ol>
+            <li>Open the Orders menu and choose New order, or explore the included sample. Rename the sample and replace its measurements before using it for real fabric.</li>
+            <li>Enter the number of complete sets and the width of the new fabric roll. Add each usable rectangular offcut separately. All material in an order must be the same kind.</li>
+            <li>Add the rectangular components required for one set, including their quantities. Enter whole millimeters, with seam allowances already included. Length follows the fabric grain; allow 90° rotation only when your material permits it.</li>
+            <li>Open the layout to check complete sets, missing pieces, and the planned length of new fabric. Select an offcut or the new roll to inspect its diagram. Zoom or select a numbered piece to read its details.</li>
+            <li>Check your physical material, then mark cuts in order. Tap the last completed cut to undo that step. Use Share cutting list to send a text copy through the system share sheet.</li>
+          </ol>
+        </section>
+        <section class="note" aria-labelledby="measure">
+          <h2 id="measure">Measure once more</h2>
+          <p>Each plan is one possible arrangement. A different arrangement may use less fabric.</p>
+          <p>The planner does not add seam allowance or account for blade width, shrinkage, print matching, joined pieces, or curved shapes. Measure only the usable rectangle after removing damaged edges.</p>
+          <dl>
+            <dt>Units</dt><dd>Whole millimeters, 1–50,000 mm per dimension</dd>
+            <dt>Order limits</dt><dd>1–60 sets, up to 30 offcuts, 16 component types, and 240 individual pieces across the order</dd>
+            <dt>Device</dt><dd>iPhone with iOS 17 or later</dd>
+            <dt>Purchase</dt><dd>One-time paid download, US$2.99 in the U.S. storefront. No subscriptions or in-app purchases. Check your App Store for local pricing.</dd>
+          </dl>
+        </section>
+      </div>
+      <section aria-labelledby="answers">
+        <h2 id="answers">Help at the cutting table</h2>
+        <h3>Why did my checked steps disappear?</h3>
+        <p>Changing an order’s planning inputs recalculates the layout and clears its previous cutting progress. Renaming an order alone keeps its progress. Check the new diagram before continuing on fabric you have already cut.</p>
+        <h3>Why does the app ask me to check the roll width?</h3>
+        <p>A missing piece must fit across the new roll in an allowed orientation. Check its dimensions, grain direction, rotation setting, and the usable roll width. A different physical fabric width may be necessary.</p>
+        <h3>Where are my orders saved?</h3>
+        <p>Orders and cutting progress are saved on your device. No account or internet connection is needed to plan. Device backups may include this data, depending on your system settings. SelvageSet has no separate cloud sync, backup export, or import feature; a shared cutting list is a text reference, not a restorable backup.</p>
+        <h3>What if a save warning appears?</h3>
+        <p>If the latest edit could not be saved, keep the order open and check available device storage. Share a text reference if possible. If saved orders cannot be read, the app preserves the original file and does not save changes made in that session. Contact support before deleting the app; the developer cannot retrieve your local orders.</p>
+        <h3>How do I delete an order?</h3>
+        <p>Open Orders, choose Delete order, and confirm. This removes the current order from the app on this device. Copies you shared and copies in device backups are managed separately by their destinations and your system settings.</p>
+        <h3>What should I include in a support request?</h3>
+        <p>Include your app version, iOS version, iPhone model, the steps that led to the issue, and what you expected. For a layout question, provide a small fictional example with dimensions, quantities, and rotation settings. Review screenshots and text for private information before posting.</p>
+      </section>
+    </main>
+    <footer>SelvageSet: Fabric Cut Planner · <a href="privacy.html">Privacy policy</a></footer>
+  </div>
+</body>
+</html>
