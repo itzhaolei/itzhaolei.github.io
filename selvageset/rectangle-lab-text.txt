@@ -1,0 +1,43 @@
+SELVAGESET RECTANGLE LAB
+Plain-text companion to the three-page printable practice
+
+PURPOSE AND LIMITS
+Practice comparing rectangular cut sizes with separate rectangular pieces of usable material. This is paper layout practice only. It is not a sewing or garment pattern. Paper results do not model fabric behavior or promise savings.
+
+SCALE AND DIMENSIONS
+The outlined boards and loose pieces are at 1:2 scale: each paper length is half the stated full-size length. Dimensions use millimeters (mm). Full-size piece dimensions are outer cut sizes, including any seam allowance. No seam allowance is added here, and no allowance amount is specified.
+
+GET READY
+1. Choose either the A4 PDF or the US Letter PDF for your matching paper. Print all three pages from that one PDF, single-sided at 100% or Actual Size. Do not use Fit, Shrink, booklet, or multiple pages per sheet.
+2. Measure the horizontal bar on every page between its 0 and 50 endpoint tick centers. Each must be 50 mm on the physical paper. This bar is actual length, not halved.
+3. On page 3, measure piece A in both directions: its solid outline must be 100 mm wide and 100 mm tall. Measure to the middle of each outline, not its outside edge. This also checks the second printing direction.
+4. If a measurement is off, stop. Check the paper size and printing settings, then reprint and remeasure. If printed double-sided, reprint single-sided so the loose pieces can be cut without cutting a board.
+5. Cut out only pieces A and B on page 3, following the middle of their solid outlines. Keep the two boards on page 1 and the board on page 2 whole. The two loose pieces have a 6 mm space between them.
+6. Keep piece edges parallel to board edges. Do not join, tile, fold, trim, or overlap pieces. Every piece must remain whole and entirely inside one board. A turn is allowed only when the stated direction rule permits it.
+
+PAGE 1: CAN AREA FOOL YOU?
+Challenge 01: Two strips, one square.
+There are two separate strips, A1 and A2. Each represents a full-size 300 x 100 mm strip. Each printed board measures 150 x 50 mm.
+Piece A represents one full-size 200 x 200 mm square. Its paper cutout is 100 x 100 mm.
+Place A over A1, then over A2. Can A fit entirely inside either separate strip?
+Record one answer: Fits one strip / Does not fit.
+The strips must stay separate. You may not join two partial pieces into a square.
+
+PAGE 2: WHAT CHANGES WHEN YOU TURN?
+Challenge 02: One board, two direction rules.
+Board B represents one usable full-size 300 x 200 mm rectangle. The printed board is 150 mm wide and 100 mm tall. Its TOP arrow points up.
+Loose piece B represents a full-size 160 x 240 mm rectangle. Its paper cutout is 80 mm wide and 120 mm tall. Its TOP arrow initially points up.
+Try 1: Direction locked. Keep both TOP arrows pointing up, with corresponding edges parallel. Record Fits / Does not fit.
+Try 2: Quarter turn allowed. Turn B by 90 degrees only if the pattern, grain, stretch, and print allow that change of direction. Record Fits / Does not fit.
+No piece may extend past the board. The second result applies only under the allowed-turn rule.
+
+PAGE 3: CUT TWO. TRY BOTH.
+Diagram description: two separate solid-outline cutouts sit side by side, with a 6 mm gap. The left cutout is square A, 100 x 100 mm on paper. The right is tall rectangle B, 80 x 120 mm on paper. B has an upward arrow marked TOP and the words Original direction. No board is printed behind either cutout.
+
+CHECK YOUR REASONING
+01: Does not fit. The two strips total 2 x 300 x 100 = 60,000 square millimeters. The square is 200 x 200 = 40,000 square millimeters. More total area does not supply one continuous rectangle of the needed shape. Each separate strip is only 100 mm wide, while the whole square needs 200 mm.
+02, direction locked: Does not fit. Piece B is 160 mm wide and 240 mm tall; the board is 300 mm wide and 200 mm tall. The piece height exceeds the board height by 40 mm full size, or 20 mm on paper.
+02, permitted quarter turn: Fits geometrically. B becomes 240 mm wide and 160 mm tall, which is within 300 x 200 mm. On paper, 120 x 80 mm fits within 150 x 100 mm. Rotation does not change the piece area. If direction rules prohibit that turn, this fit is unavailable.
+
+BEFORE ANY REAL CUT
+Remeasure usable fabric, include seam allowances in the outer cut dimensions you enter, respect pattern, grain, stretch, and print direction, and test the full-size placement in person. This paper activity does not validate an actual cut or finished item.

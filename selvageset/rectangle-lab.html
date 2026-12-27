@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Will it fit? Two printable fabric puzzles | SelvageSet</title>
+<meta name="description" content="Compare two narrow offcuts with one square, then turn a rectangle to test direction. Try both fabric layout puzzles on screen or print the A4 or US Letter worksheets.">
+<style>
+:root{--paper:#faf6ec;--white:#fffef9;--ink:#33272a;--hint:#695857;--rule:#c9b6a9;--accent:#88173a;--green:#20584b;--chip:#f6e6e1;--cloth:#f1d9c2;--mark:#792238;--tag:#f4e2af}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:1.05rem/1.56 system-ui,sans-serif;overflow-wrap:anywhere}
+.shell{width:min(calc(100% - 2.4rem),65rem);margin:auto}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+header,footer,.nav,.actions{display:flex;gap:.75rem 1.3rem;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.25rem 0;border-bottom:1px dashed var(--rule)}
+.home{font-size:1.48rem;font-weight:800;letter-spacing:-.05em;text-decoration:none}
+.nav a{padding:.5rem 0}
+.kicker{font-size:.78rem;font-weight:750;color:var(--accent);letter-spacing:.125em;text-transform:uppercase}
+.start{padding:clamp(2rem,5vw,4.5rem) 0 1.8rem;max-width:48rem}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.09;text-wrap:balance;letter-spacing:-.035em;margin:.5rem 0 .9rem}
+h1{font-size:clamp(2.9rem,8vw,5.7rem);font-weight:500}
+h2{font-size:clamp(1.9rem,4vw,2.65rem)}
+p{margin:.65rem 0 .85rem;max-width:44rem}
+.start p{font-size:1.17rem;color:var(--hint)}
+.pair{display:grid;gap:1.25rem;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.card{background:var(--white);padding:clamp(1rem,3.35vw,2.15rem);border:1px solid var(--rule);border-radius:1rem;min-width:0}
+.diagram{margin:1.25rem 0;padding:1.2rem 0 .75rem;color:#392721;border-radius:.6rem;background-color:#f8edda;background-image:linear-gradient(90deg,#7145210b 1px,transparent 1px),linear-gradient(#7145210b 1px,transparent 1px);background-size:1rem 1rem}
+.sketch{width:78%;position:relative;margin:auto;aspect-ratio:300/248}
+.strip,.board,.piece{position:absolute;display:grid;place-items:center;font-weight:bold;font-size:1.1rem;box-shadow:inset 0 0 0 2px var(--mark)}
+.strip,.board{width:100%;background:repeating-linear-gradient(45deg,#edd2b1 0 5px,#f3dcbc 5px 10px)}
+.strip{height:40.32258%;justify-items:start;padding-left:.75rem}
+.strip+ .strip{bottom:0}
+.piece{color:#11382e;background:#85beaaa8;outline:2px dashed #20584b;outline-offset:-2px;box-shadow:none}
+.square{width:66.66667%;height:80.64516%;top:0;left:24%}
+.board{height:80.64516%;bottom:0}
+.turn{width:53.333333%;height:96.774193%;bottom:0;left:10%;transition:width .18s,height .18s}
+figcaption{font-size:.87rem;text-align:center;padding:.7rem .5rem .1rem;line-height:1.4}
+summary,label{cursor:pointer;font-weight:650}
+summary{color:var(--accent);padding:.65rem 0}
+details{border-top:1px dashed var(--rule);margin-top:1rem}
+details[open] summary{color:var(--green)}
+.controls{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;min-inline-size:0;border:0;margin:.75rem 0 0;padding:0}
+legend{color:var(--hint);font-size:.92rem;font-weight:550;padding:0 0 .5rem}
+label{display:flex;align-items:center;gap:.4rem;min-height:2.8rem;padding:.5rem .7rem;border:1px solid var(--rule);border-radius:.5rem}
+input{accent-color:var(--accent);margin:0;width:1.1rem;height:1.1rem;flex:none}
+label:has(:checked){background:var(--chip);border-color:var(--accent)}
+.turned{display:none}
+#rotation:has(#on:checked) .turn{width:80%;height:64.516129%}
+#rotation:has(#on:checked) .turned{display:inline}
+#rotation:has(#on:checked) .fixed{display:none}
+@supports not selector(:has(*)){.controls{display:none}}
+.resource{padding:clamp(1.3rem,3vw,2.5rem);background:var(--chip);border-radius:1rem;margin:1.25rem 0 2rem}
+.actions{padding:.5rem 0}
+.button{display:inline-block;background:var(--accent);color:var(--white);padding:.75rem 1.1rem;border-radius:.55rem;font-weight:650;text-decoration:none}
+.coach{padding:1.2rem 0 2.25rem}
+.note,footer{font-size:.94rem;color:var(--hint)}
+footer{border:0;border-top:1px dashed var(--rule);padding-bottom:2rem}
+@media(max-width:49rem){.pair{grid-template-columns:1fr}.diagram{max-width:28rem;margin-inline:auto}.start{padding-bottom:1rem}}
+@media(prefers-color-scheme:dark){:root{--paper:#201b1d;--white:#2c2426;--ink:#fff1e4;--accent:#ffafbf;--hint:#d3bfc0;--rule:#826b68;--green:#9ce2c8;--chip:#432a30}}
+@media(prefers-reduced-motion:reduce){.turn{transition:none}}
+@media(forced-colors:active){.strip,.board,.piece{outline:2px solid CanvasText}.piece{outline-style:dashed}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><a class="home" href="support.html">SelvageSet</a><nav class="nav" aria-label="Page"><a href="#print">Print the puzzles</a><a href="support.html">Support</a></nav></header>
+<main>
+<div class="start">
+<div class="kicker">The cutting table · Paper practice</div>
+<h1>Will it fit?</h1>
+<p>Two scraps can have plenty of fabric between them and still leave you one piece short. Test the fit before you reach for the scissors.</p>
+<p>All measurements are in millimeters. Each piece must fit on one rectangle, with its edges parallel to the fabric edges.</p>
+</div>
+<div class="pair">
+<section class="card" aria-labelledby="area">
+<div class="kicker">01 / The offcuts</div>
+<h2 id="area">Two strips, one square</h2>
+<p>You have two separate strips, each 300 × 100 mm. Can either one hold a whole 200 × 200 mm square?</p>
+<figure class="diagram">
+<div class="sketch" aria-hidden="true"><div class="strip">1</div><div class="strip">2</div><div class="piece square">A</div></div>
+<figcaption>Square A extends beyond the first strip. The gap is empty space.</figcaption>
+</figure>
+<details><summary>Check the fit</summary>
+<p><strong>No.</strong> Together the strips have 60,000 mm² of fabric. The square needs only 40,000 mm², but each strip is just 100 mm deep. The square needs 200 mm in both directions.</p>
+<p>Keep separate offcuts separate when you plan. Adding their areas hides the gap.</p>
+</details>
+</section>
+<section class="card" id="rotation" aria-labelledby="direction">
+<div class="kicker">02 / The grainline</div>
+<h2 id="direction">A quarter turn</h2>
+<p>Now try a 160 × 240 mm piece on a 300 × 200 mm rectangle. The arrow marks the top of the piece.</p>
+<figure class="diagram">
+<div class="sketch" aria-hidden="true"><div class="board"></div><div class="piece turn"><span class="fixed">↑ B</span><span class="turned">B →</span></div></div>
+<figcaption aria-live="polite"><span class="fixed">Upright · 160 × 240 mm · 40 mm too tall</span><span class="turned">Turned · 240 × 160 mm · Fits on the rectangle</span></figcaption>
+</figure>
+<fieldset class="controls"><legend>Try a direction for piece B</legend>
+<label for="off"><input type="radio" name="turn" id="off" checked>Keep upright</label>
+<label for="on"><input type="radio" name="turn" id="on">Turn 90°</label></fieldset>
+<details><summary>When can I turn it?</summary>
+<p>The upright piece is 40 mm too tall. Turning it gives a 240 × 160 mm footprint, which fits. Only turn a real piece if the pattern, grain, nap and print all allow it.</p>
+</details>
+</section>
+</div>
+<section class="resource" id="print">
+<div class="kicker">Try it on paper</div>
+<h2>Print a set for your table</h2>
+<p>Choose one three-page PDF. Print single-sided at actual size (100%). Each bar must measure 50 mm, and square A on page 3 must measure 100 mm in both directions. If either check fails, fix the print settings before you cut.</p>
+<div class="actions"><a class="button" href="selvageset-rectangle-lab-a4.pdf">A4 PDF</a><a class="button" href="selvageset-rectangle-lab-us-letter.pdf">US Letter PDF</a><a href="rectangle-lab-text.txt">Text instructions</a></div>
+<p class="note">Only cut out A and B on page 3. The paper shapes are half size. Screen diagrams show proportions only. This exercise is for layout practice and does not provide a sewing pattern.</p>
+</section>
+<section class="coach">
+<h2>Have your own measurements?</h2>
+<p>Use SelvageSet on iPhone to plan rectangular cuts and see how many complete sets fit. Enter usable dimensions and include any seam allowances in the cut sizes.</p>
+<p><a href="https://apps.apple.com/app/id6851941043">View SelvageSet on the App Store</a> · Paid download</p>
+</section>
+</main>
+<footer><span>SelvageSet · Fabric Cut Planner</span><a href="privacy.html">Privacy policy</a></footer>
+</div>
+</body>
+</html>
